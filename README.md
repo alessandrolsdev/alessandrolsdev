@@ -80,7 +80,7 @@ Event-driven task management system with RPG-style gamification using asynchrono
 
 ### 💰 [NOMAD](https://github.com/alessandrolsdev/controle-financeiro-api) - Offline-First Financial PWA
 <div align="left">
-  <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
@@ -103,7 +103,8 @@ Complete financial management system with offline-first architecture and intelli
 <div align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vue.js_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D"/>
+  <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 </div>
@@ -111,12 +112,12 @@ Complete financial management system with offline-first architecture and intelli
 Social network focused on performance optimization and real-time interactions.
 
 **Key Features:**
-- Sub-millisecond response times using Fastify's low-overhead architecture
-- Distributed caching with Redis for frequent queries
-- Strict validation with Zod for type safety
-- Modular monorepo structure for maintainability
+- Container-first local stack with Traefik as the single entry point
+- Session renewal and revocation with short-lived access tokens and httpOnly refresh cookies
+- Rich presence over an authenticated WebSocket, served by a dedicated Go service
+- Redis for refresh sessions, presence and rate limiting
 
-**Technical Highlights:** Optimized database queries, connection pooling, horizontal scaling ready.
+**Technical Highlights:** Strict JWT validation with key rotation, structured logging and a CI security gate for logs.
 
 ---
 
@@ -150,8 +151,8 @@ Desktop automation solution for financial data extraction. Hybrid engine combini
 Cross-platform mobile app with geolocation, real-time feeds, and push notification engagement system. Implements Clean Architecture for maintainable codebase.
 
 ### 🏢 SaaS Mestre - Enterprise Boilerplate
-**Stack:** FastAPI, Vue 3, SQLAlchemy, Clean Architecture  
-Production-ready SaaS accelerator with OAuth2 authentication, background task scheduling (APScheduler), and decoupled layer architecture.
+**Stack:** FastAPI, React 19, SQLAlchemy, Docker  
+Multi-niche SaaS starter (finance, gym, beauty) with JWT authentication, background task scheduling (APScheduler) and a dashboard per niche.
 
 ### 🎙️ [Clutch Discord Bot - AI & Real-Time Audio](https://github.com/alessandrolsdev/clutch-discord-bot)
 **Stack:** Python 3.11, Discord.py, UDP Sockets, Gemini AI  
@@ -162,11 +163,11 @@ Advanced platform featuring real-time audio streaming via UDP, voice modulation 
 Image classification platform using Gemini Vision API to analyze and categorize photos into RPG rarity tiers based on visual context.
 
 ### 🏦 [Banco New - Banking System](https://github.com/alessandrolsdev/banco-py)
-**Stack:** Angular 18, FastAPI, GraphQL, Docker  
+**Stack:** Angular 21, FastAPI, GraphQL, Docker  
 Complete banking platform with atomic transactions (ACID compliance), type-safe GraphQL API using Strawberry, and containerized environment.
 
 ### 🎨 [Interactive Portfolio](https://alessandro-linktree.vercel.app/)
-**Stack:** Next.js 14, TypeScript, Framer Motion, Gemini API  
+**Stack:** Next.js 16, TypeScript, Framer Motion, Gemini API  
 Immersive portfolio with complex micro-interactions, 3D tilt effects, and integrated AI chatbot for conversational interface.
 
 </details>
